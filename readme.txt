@@ -3,7 +3,7 @@ Contributors: im_niloy,codeixer,jorisvanmontfort,blazecommerce
 Tags: wishlist for woocommerce,wishlist, woocommerce wishlist,ti wishlist, add to wishlist
 Requires at least: 5.0
 Tested up to: 7.2
-Stable tag: 2.0.8
+Stable tag: 2.0.9
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -78,6 +78,11 @@ To install the WooCommerce Wishlist plugin, please follow these steps:
 
 
 == Changelog ==
+
+= 2.0.9 - 4 Dec 26 =
+
+* Tweak: Tested up to WordPress 7.2 and WooCommerce 11.3
+* Tweak: Remove the Tested up to line from the plugin header (WordPress.org reads it from readme.txt)
 
 = 2.0.8 - 15 Oct 26 =
 
@@ -205,3 +210,8 @@ Initial release
 
 = Stable =
 1.0.0
+
+== Upgrade Notice ==
+
+= 2.0.9 =
+Compatibility update: tested up to WordPress 7.2 and WooCommerce 11.3. No changes to how the wishlist works.

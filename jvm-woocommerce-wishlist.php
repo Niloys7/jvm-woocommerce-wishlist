@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Wishlist for WooCommerce
  * Description: Enhance your e-commerce store's functionality with WooCommerce Wishlist - the ultimate tool that adds a powerful and lightweight wishlist feature. Improve your customer's shopping experience and boost your sales with this essential addition to your online store.
- * Version: 2.0.8
+ * Version: 2.0.9
  * Author: Codeixer
  * Author URI: https://codeixer.com
  * WC requires at least: 5.0
